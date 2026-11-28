@@ -519,7 +519,7 @@ def main():
 
     clicked_example = None
     if not active_conv["messages"]:
-        clicked_example = render_landing_screen()
+       clicked_example = render_landing_screen(schema)
     else:
         st.markdown(
             f"""
